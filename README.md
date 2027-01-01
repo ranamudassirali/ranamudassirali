@@ -17,7 +17,7 @@
 
 I am a **BS Computer Science graduate** with a perfect **4.0/4.0 CGPA** and **Patron’s Gold Medal**. My passion lies at the intersection of Artificial Intelligence, Machine Learning, and Agentic Systems. I specialize in building autonomous, production-ready solutions — from AI News Agents and RAG-based assistants to AI SaaS platforms.
 
-* 🎓 **Education:** BS Computer Science — COMSATS University Islamabad (Sahiwal)
+* 🎓 **Education:** BS Computer Science 
 * 🏅 **Achievement:** 4.0/4.0 CGPA (Patron’s Gold Medal)
 * 🧠 **Focus:** Agentic AI (LangGraph, ReAct), Generative AI (RAG, LLMs), Full-Stack AI SaaS
 * 💼 **Current:** Engineering autonomous reasoning agents for real-world utility.
