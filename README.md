@@ -3,12 +3,6 @@
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=35&pause=1000&color=007BFF&center=true&vCenter=true&width=600&lines=ML+/+AI+Engineer;Agentic+Systems+Specialist;Full-Stack+AI+SaaS+Developer;4.0+CGPA+Gold+Medalist" alt="Typing SVG" />
 
-  <p align="center">
-    <a href="https://linkedin.com/in/rana-mudassir-ali-9a9a25238">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-    </a>
-
-  </p>
 </div>
 
 ---
